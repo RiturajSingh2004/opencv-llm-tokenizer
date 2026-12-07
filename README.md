@@ -211,3 +211,7 @@ For more information, see the Doxygen ducumentation by running [Doxyfile](https:
 ---
 
 *Developed for OpenCV as part of Google Summer of Code*
+
+## System Architecture
+
+![System Architecture](system_architecture_diagram.png)
